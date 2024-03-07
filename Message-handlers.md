@@ -1,4 +1,4 @@
-| PTB 13.15 Handlers           | _update.message_ availability | _update.callback_query_ availability |
+| PTB Handlers           | _update.message_ availability | _update.callback_query_ availability |
 |------------------------------|------------------------------|------------------------------------|
 | [Handler](telegram.ext.Handler)                    | Available                    | -                                  |
 | [CallbackQueryHandler](telegram.ext.CallbackQueryHandler) | -                            | Available                          |
